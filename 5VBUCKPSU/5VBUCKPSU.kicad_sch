@@ -1967,12 +1967,6 @@
 		(uuid "0a412b49-4bf1-42de-9c82-eb3dc26b2a17")
 	)
 	(junction
-		(at 58.42 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1220143c-9a4e-4832-8b7f-6fac9f03f22d")
-	)
-	(junction
 		(at 125.73 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2013,6 +2007,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c62fe48-0ce5-443c-bc22-10a1ff1fc9ab")
+	)
+	(junction
+		(at 49.53 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51d58e3a-74fa-40c5-ab44-b828d45692b5")
+	)
+	(junction
+		(at 49.53 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5351fbaf-269c-46d3-b511-ded72c440130")
 	)
 	(junction
 		(at 172.72 59.69)
@@ -2099,6 +2105,16 @@
 			(type default)
 		)
 		(uuid "02cc0e0f-e67a-4749-b56e-a82256831f83")
+	)
+	(wire
+		(pts
+			(xy 59.69 30.48) (xy 62.23 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07efb22d-c190-4f32-a544-2de0a7aadc41")
 	)
 	(wire
 		(pts
@@ -2292,7 +2308,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 30.48) (xy 58.42 30.48)
+			(xy 48.26 30.48) (xy 49.53 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2309,6 +2325,16 @@
 			(type default)
 		)
 		(uuid "460ba870-f5c3-4dbe-be28-6e7524c11fbc")
+	)
+	(wire
+		(pts
+			(xy 49.53 48.26) (xy 35.56 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c1c3b32-1667-4ad9-be5a-05db73aa3f11")
 	)
 	(wire
 		(pts
@@ -2349,6 +2375,16 @@
 			(type default)
 		)
 		(uuid "53fb6f1d-174f-4384-9e1c-d26647a8568a")
+	)
+	(wire
+		(pts
+			(xy 49.53 30.48) (xy 52.07 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "576879ef-7883-4bb4-8ef0-cad719ebf91d")
 	)
 	(wire
 		(pts
@@ -2582,16 +2618,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 48.26) (xy 58.42 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8839b415-b5f0-439b-a09b-d39c37bb3d2b")
-	)
-	(wire
-		(pts
 			(xy 52.07 157.48) (xy 52.07 179.07)
 		)
 		(stroke
@@ -2782,6 +2808,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 30.48) (xy 49.53 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c073a120-12b6-4ed4-a1c1-982552a12b39")
+	)
+	(wire
+		(pts
 			(xy 101.6 147.32) (xy 109.22 147.32)
 		)
 		(stroke
@@ -2942,7 +2978,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 48.26) (xy 58.42 30.48)
+			(xy 49.53 49.53) (xy 49.53 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3089,16 +3125,6 @@
 			(type default)
 		)
 		(uuid "f644ec1e-876f-4585-b180-644e653bab03")
-	)
-	(wire
-		(pts
-			(xy 58.42 30.48) (xy 62.23 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f649bd7e-1211-4487-a573-98f0c75932cc")
 	)
 	(wire
 		(pts
@@ -3514,7 +3540,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "0R*2"
 			(at 229.87 50.8 90)
 			(effects
 				(font
@@ -3710,7 +3736,7 @@
 				)
 			)
 		)
-		(property "Value" "AMP"
+		(property "Value" "AUX"
 			(at 263.525 137.16 0)
 			(effects
 				(font
@@ -4300,6 +4326,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 55.88 30.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3630a59c-eee8-44b0-aec4-b9f2194c82f9")
+		(property "Reference" "F2"
+			(at 55.88 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T3A"
+			(at 55.88 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 55.88 32.258 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 55.88 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0a127aa2-27a0-4b8a-967b-a6619849ffd3")
+		)
+		(pin "2"
+			(uuid "94599b24-fccc-4187-9a20-b48f43382ccb")
+		)
+		(instances
+			(project "5VBUCKPSU"
+				(path "/e69d87da-547d-4268-961e-424580f77037"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 172.72 73.66 0)
 		(unit 1)
@@ -4852,7 +4946,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "0R*3"
 			(at 229.87 59.69 90)
 			(effects
 				(font
@@ -5518,7 +5612,7 @@
 				)
 			)
 		)
-		(property "Value" "0R*"
+		(property "Value" "0R*1"
 			(at 167.64 109.22 90)
 			(effects
 				(font
@@ -5586,7 +5680,7 @@
 				)
 			)
 		)
-		(property "Value" "PWR IN"
+		(property "Value" "IN"
 			(at 31.115 27.94 0)
 			(effects
 				(font
