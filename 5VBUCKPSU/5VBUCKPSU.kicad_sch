@@ -5680,7 +5680,7 @@
 				)
 			)
 		)
-		(property "Value" "IN"
+		(property "Value" "CHG IN"
 			(at 31.115 27.94 0)
 			(effects
 				(font
